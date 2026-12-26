@@ -1,0 +1,1250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#064E3B">
+  <meta name="description" content="Aurelia Clinic — modern dental and skin care in Gulberg, Lahore. Experienced specialists, transparent pricing, and direct WhatsApp booking.">
+  <meta property="og:title" content="Aurelia Clinic — Modern Dental &amp; Skin Care">
+  <meta property="og:description" content="Experienced specialists, transparent pricing, and zero waiting-room friction. Book your consultation directly on WhatsApp.">
+  <meta property="og:type" content="website">
+  <title>Aurelia Clinic — Modern Dental &amp; Skin Care</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Plus+Jakarta+Sans:wght@600;700&amp;family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Reusable inline icon sprite (no external icon fonts, zero broken icons) -->
+  <svg class="icon-sprite" aria-hidden="true" focusable="false">
+    <symbol id="i-whatsapp" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M21 11.5a8.5 8.5 0 0 1-8.5 8.5 8.4 8.4 0 0 1-3.8-.9L3 20.5l1.4-5.6a8.5 8.5 0 1 1 16.6-3.4Z"/>
+      <path d="M9 9.2c.2 1.8 1.9 3.7 3.8 4 .8.1 1.6-.1 2.1-.5l.8-.6-.9-1-.8.4c-.4.2-.8.2-1.2 0-.6-.3-1.2-.9-1.5-1.6-.1-.4-.1-.8.1-1.1l.4-.8-1-.8-.6.7c-.4.4-.7.9-.8 1.3Z"/>
+    </symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M5 12h14M13 6l6 6-6 6"/>
+    </symbol>
+    <symbol id="i-star" viewBox="0 0 24 24" fill="currentColor">
+      <path d="m12 2.6 2.9 5.9 6.5.9-4.7 4.6 1.1 6.5-5.8-3.1-5.8 3.1 1.1-6.5L2.6 9.4l6.5-.9L12 2.6Z"/>
+    </symbol>
+    <symbol id="i-verified" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M12 2.5 5 5.5v6c0 4.5 3 7.9 7 9.2 4-1.3 7-4.7 7-9.2v-6l-7-3Z"/>
+      <path d="m9 12 2 2 4-4"/>
+    </symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="3" y="5" width="18" height="16" rx="3"/>
+      <path d="M8 3v4M16 3v4M3 10h18M8 15h3"/>
+    </symbol>
+    <symbol id="i-event" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="3" y="5" width="18" height="16" rx="3"/>
+      <path d="M8 3v4M16 3v4M3 10h18m-7 4 2 2 4-4"/>
+    </symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M20 10c0 5.2-8 11-8 11s-8-5.8-8-11a8 8 0 1 1 16 0Z"/>
+      <circle cx="12" cy="10" r="2.5"/>
+    </symbol>
+    <symbol id="i-directions" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M4 10.5 10.5 4l9.5 9.5-6.5 6.5L4 10.5Z"/>
+      <path d="M9.5 14.5 14 10l-3-3"/>
+    </symbol>
+    <symbol id="i-compare" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="3" y="4" width="18" height="16" rx="3"/>
+      <path d="M12 4v16M8 10l-2 2 2 2M16 10l2 2-2 2"/>
+    </symbol>
+    <symbol id="i-medical" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M12 3 5 6v6c0 4.3 2.9 7.6 7 9 4.1-1.4 7-4.7 7-9V6l-7-3Z"/>
+      <path d="M12 9v6M9 12h6"/>
+    </symbol>
+    <symbol id="i-receipt" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M6 3h12v18l-3-2-3 2-3-2-3 2V3Z"/>
+      <path d="M9 8h6M9 12h6M9 16h4"/>
+    </symbol>
+    <symbol id="i-schedule" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="12" cy="12" r="9"/>
+      <path d="M12 7v5l3.5 2"/>
+    </symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="m6 9 6 6 6-6"/>
+    </symbol>
+    <symbol id="i-zoom" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="m9 8-4 4 4 4M15 8l4 4-4 4"/>
+    </symbol>
+    <symbol id="i-sterile" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M12 3 5 6v6c0 4.3 2.9 7.6 7 9 4.1-1.4 7-4.7 7-9V6l-7-3Z"/>
+      <path d="m9 12 2 2 4-4"/>
+    </symbol>
+    <symbol id="i-tech" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="3" y="4" width="18" height="13" rx="2"/>
+      <path d="M8 21h8M12 17v4M7 9h2l1.2-2 1.6 4 1.2-2H17"/>
+    </symbol>
+    <symbol id="i-room" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="4" y="3" width="16" height="18" rx="2"/>
+      <path d="M14 12h.01"/>
+      <circle cx="11" cy="12" r="1.5"/>
+      <path d="M4 21h16"/>
+    </symbol>
+  </svg>
+
+  <!-- Sticky glassmorphic navigation -->
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand" href="#/" aria-label="Aurelia Clinic, home">
+        <span class="brand-mark" aria-hidden="true">A</span>
+        <span class="brand-text">
+          <span class="brand-name shrink-0 truncate max-w-[155px]" data-clinic-name>Aurelia Clinic</span>
+          <span class="brand-sub">Dental &amp; Skin</span>
+        </span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a class="nav-link" data-nav="home" href="#/">Home</a>
+        <a class="nav-link" data-nav="treatments" href="#/treatments">Treatments</a>
+        <a class="nav-link" data-nav="results" href="#/results">Results</a>
+        <a class="nav-link" data-nav="doctors" href="#/doctors">Doctors</a>
+        <a class="nav-link" data-nav="contact" href="#/contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a class="btn btn-whatsapp btn-icon-only nav-cta" data-whatsapp="book" href="https://wa.me/923000000000?text=Hello%2C%20I%27d%20like%20to%20book%20an%20appointment." target="_blank" rel="noopener noreferrer" aria-label="Book on WhatsApp">
+          <svg class="icon icon-md" aria-hidden="true"><use href="#i-whatsapp"/></svg>
+          <span class="btn-label-short">WhatsApp</span>
+          <span class="btn-label-full">Book on WhatsApp</span>
+        </a>
+        <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-drawer">
+          <span class="menu-bars" aria-hidden="true"><span></span><span></span><span></span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-drawer" id="mobile-drawer" hidden>
+      <div class="container drawer-inner">
+        <nav class="drawer-nav" aria-label="Mobile navigation">
+          <a class="drawer-link" data-nav="home" href="#/">Home</a>
+          <a class="drawer-link" data-nav="treatments" href="#/treatments">Treatments</a>
+          <a class="drawer-link" data-nav="results" href="#/results">Results</a>
+          <a class="drawer-link" data-nav="doctors" href="#/doctors">Doctors</a>
+          <a class="drawer-link" data-nav="contact" href="#/contact">Contact</a>
+        </nav>
+        <a class="btn btn-whatsapp btn-block drawer-cta" data-whatsapp="book" href="https://wa.me/923000000000?text=Hello%2C%20I%27d%20like%20to%20book%20an%20appointment." target="_blank" rel="noopener noreferrer">
+          <svg class="icon icon-md" aria-hidden="true"><use href="#i-whatsapp"/></svg>
+          <span>Book on WhatsApp</span>
+        </a>
+      </div>
+    </div>
+  </header>
+  <div class="drawer-backdrop" id="drawer-backdrop" hidden></div>
+
+  <main id="top" class="page-wrapper">
+    <!-- ==================== PAGE 1: HOME ==================== -->
+    <div class="page" data-page="home">
+      <!-- Hero -->
+      <section class="hero" aria-labelledby="hero-title">
+        <img class="hero-bg" src="images/stitch/hero-clinic.webp" alt="Sunlit interior of Aurelia Clinic featuring warm sand walls and deep emerald seating" width="1200" height="896" loading="eager" fetchpriority="high" decoding="async" onerror="if(!this.dataset.fallback)this.style.visibility='hidden'">
+        <div class="hero-overlay" aria-hidden="true"></div>
+        <div class="container hero-content">
+          <div class="hero-main">
+            <p class="eyebrow eyebrow--badge hero-badge"><span class="eyebrow-dot eyebrow-dot--green" aria-hidden="true"></span>Private Dental &amp; Skin Clinic · <span data-clinic-location>Gulberg, Lahore</span></p>
+            <h1 id="hero-title">Modern Dental &amp; Skin Care, Booked in Seconds.</h1>
+            <p class="body-lead body-lead--dark">Experienced specialists, transparent pricing, and zero waiting-room friction. Book your consultation directly on WhatsApp.</p>
+            <div class="hero-actions">
+              <a class="btn btn-whatsapp" data-whatsapp="book" href="https://wa.me/923000000000?text=Hello%2C%20I%27d%20like%20to%20book%20an%20appointment." target="_blank" rel="noopener noreferrer">
+                <svg class="icon icon-md" aria-hidden="true"><use href="#i-whatsapp"/></svg>
+                <span>Book on WhatsApp</span>
+              </a>
+              <a class="btn btn-light" href="#/treatments">
+                <span>Explore Treatments</span>
+                <svg class="icon icon-md" aria-hidden="true"><use href="#i-arrow"/></svg>
+              </a>
+            </div>
+          </div>
+
+          <ul class="hero-trust" aria-label="Clinic highlights">
+            <li><svg class="icon icon-md icon-gold icon-fill" aria-hidden="true"><use href="#i-star"/></svg><span>4.9 ★ Google Rating</span></li>
+            <li><svg class="icon icon-md icon-gold" aria-hidden="true"><use href="#i-verified"/></svg><span>10+ Years Experience</span></li>
+            <li><svg class="icon icon-md icon-gold" aria-hidden="true"><use href="#i-calendar"/></svg><span>Same-Week Slots</span></li>
+            <li><svg class="icon icon-md icon-gold" aria-hidden="true"><use href="#i-pin"/></svg><span data-clinic-location>Gulberg, Lahore</span></li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- Asymmetric bento trust strip -->
+      <section class="section section--white" aria-label="Clinic trust highlights">
+        <div class="container">
+          <div class="bento-grid">
+            <div class="bento-tile bento-tile--featured reveal">
+              <div class="bento-tile__top">
+                <span class="eyebrow">Verified Patient Trust</span>
+                <span class="bento-tile__icon"><svg class="icon icon-lg icon-fill" aria-hidden="true"><use href="#i-star"/></svg></span>
+              </div>
+              <div>
+                <p class="bento-tile__value">4.9 ★</p>
+                <p class="bento-tile__meta">Google Rating · 12,000+ Patients Treated</p>
+              </div>
+            </div>
+            <div class="bento-tile reveal">
+              <div class="bento-tile__top">
+                <span class="eyebrow">Clinical Practice</span>
+                <span class="bento-tile__icon"><svg class="icon icon-lg" aria-hidden="true"><use href="#i-verified"/></svg></span>
+              </div>
+              <div>
+                <p class="bento-tile__value bento-tile__value--md">10+ Years</p>
+                <p class="body-md">Senior FCPS dental &amp; skin specialists</p>
+              </div>
+            </div>
+            <div class="bento-tile reveal">
+              <div class="bento-tile__top">
+                <span class="eyebrow">Availability</span>
+                <span class="bento-tile__icon"><svg class="icon icon-lg" aria-hidden="true"><use href="#i-event"/></svg></span>
+              </div>
+              <div>
+                <p class="bento-tile__value bento-tile__value--md">Same-Week</p>
+                <p class="body-md">Confirmed on WhatsApp</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Signature treatments -->
+      <section class="section section--warm" aria-labelledby="home-treatments-title">
+        <div class="container">
+          <div class="section-head section-head--row reveal">
+            <div class="section-head__text">
+              <span class="eyebrow">Signature Treatments</span>
+              <h2 class="section-title" id="home-treatments-title">A closer look at what we do.</h2>
+            </div>
+            <a class="btn btn-text" href="#/treatments">
+              <span>View all treatments</span>
+              <svg class="icon icon-md" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+          </div>
+
+          <div class="grid grid--3" style="margin-top: 32px;">
+            <article class="action-card reveal">
+              <div>
+                <div class="media-frame action-card__media">
+                  <img src="images/stitch/dental-whitening.webp" alt="Dental specialist performing teeth whitening and scaling" width="1200" height="896" loading="lazy" decoding="async" onerror="if(!this.dataset.fallback)this.style.visibility='hidden'">
+                  <div class="media-overlay" aria-hidden="true"></div>
+                </div>
+                <div class="action-card__body">
+                  <span class="category-pill">Dental Care</span>
+                  <h3 class="card-title">Teeth Whitening &amp; Scaling</h3>
+                  <p class="body-md">A brighter, cleaner smile in one comfortable visit.</p>
+                </div>
+              </div>
+              <footer class="action-card__footer">
+                <a class="btn btn-whatsapp btn-block" data-whatsapp="price:Teeth Whitening &amp; Scaling" href="https://wa.me/923000000000?text=Hello%2C%20I%27d%20like%20to%20book%20an%20appointment." target="_blank" rel="noopener noreferrer">
+                  <svg class="icon icon-md" aria-hidden="true"><use href="#i-whatsapp"/></svg>
+                  <span>Ask Price on WhatsApp</span>
+                </a>
+              </footer>
+            </article>
+
+            <article class="action-card reveal">
+              <div>
+                <div class="media-frame action-card__media">
+                  <img src="images/stitch/clear-aligners.webp" alt="Patient holding crystal clear orthodontic aligners" width="1200" height="896" loading="lazy" decoding="async" onerror="if(!this.dataset.fallback)this.style.visibility='hidden'">
+                  <div class="media-overlay" aria-hidden="true"></div>
+                </div>
+                <div class="action-card__body">
+                  <span class="category-pill">Orthodontics</span>
+                  <h3 class="card-title">Braces &amp; Clear Aligners</h3>
+                  <p class="body-md">Straighter teeth with discreet, carefully planned alignment.</p>
+                </div>
+              </div>
+              <footer class="action-card__footer">
+                <a class="btn btn-whatsapp btn-block" data-whatsapp="price:Braces &amp; Clear Aligners" href="https://wa.me/923000000000?text=Hello%2C%20I%27d%20like%20to%20book%20an%20appointment." target="_blank" rel="noopener noreferrer">
+                  <svg class="icon icon-md" aria-hidden="true"><use href="#i-whatsapp"/></svg>
+                  <span>Ask Price on WhatsApp</span>
+                </a>
+              </footer>
+            </article>
+
+            <article class="action-card reveal">
+              <div>
+                <div class="media-frame action-card__media">
+                  <img src="images/stitch/hydrafacial.webp" alt="Calm HydraFacial skin glow session" width="1200" height="896" loading="lazy" decoding="async" onerror="if(!this.dataset.fallback)this.style.visibility='hidden'">
+                  <div class="media-overlay" aria-hidden="true"></div>
+                </div>
+                <div class="action-card__body">
+                  <span class="category-pill category-pill--sand">Skin &amp; Glow</span>
+                  <h3 class="card-title">HydraFacial &amp; Skin Glow</h3>
+                  <p class="body-md">Deep cleanse and hydration for a calm, even complexion.</p>
+                </div>
+              </div>
+              <footer class="action-card__footer">
+                <a class="btn btn-whatsapp btn-block" data-whatsapp="price:HydraFacial &amp; Skin Glow" href="https://wa.me/923000000000?text=Hello%2C%20I%27d%20like%20to%20book%20an%20appointment." target="_blank" rel="noopener noreferrer">
+                  <svg class="icon icon-md" aria-hidden="true"><use href="#i-whatsapp"/></svg>
+                  <span>Ask Price on WhatsApp</span>
+                </a>
+              </footer>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Clinical results sliders -->
+      <section class="section section--dark" aria-labelledby="home-results-title">
+        <div class="container">
+          <div class="section-head section-head--row section-head--dark reveal">
+            <div class="section-head__text">
+              <span class="eyebrow eyebrow--dark">Clinical Results</span>
+              <h2 class="section-title" id="home-results-title">Natural outcomes, documented clearly.</h2>
+            </div>
+            <a class="btn btn-gold" href="#/results">
+              <span>View All Results</span>
+              <svg class="icon icon-md" aria-hidden="true"><use href="#i-compare"/></svg>
+            </a>
+          </div>
+
+          <div class="grid grid--2" style="margin-top: 32px;">
+            <article class="compare-card reveal">
+              <div class="compare-card__body">
+                <div class="compare-stage" data-comparison>
+                  <img class="compare-img" src="images/stitch/smile-after.webp" alt="Brighter smile after whitening treatment" width="1200" height="896" loading="lazy" decoding="async" onerror="if(!this.dataset.fallback)this.style.visibility='hidden'">
+                  <div class="compare-before-wrap">
+                    <img class="compare-img" src="images/stitch/smile-before.webp" alt="Smile before whitening treatment" width="1200" height="896" loading="lazy" decoding="async" onerror="if(!this.dataset.fallback)this.style.visibility='hidden'">
+                  </div>
+                  <span class="compare-pill compare-pill--before">Before</span>
+                  <span class="compare-pill compare-pill--after">After 1 Visit</span>
+                  <span class="compare-handle" aria-hidden="true"><svg class="icon" ><use href="#i-zoom"/></svg></span>
+                </div>
+                <div>
+                  <label class="compare-label" for="home-slider-dental">Slide to compare Dental Whitening</label>
+                  <input class="compare-range" id="home-slider-dental" type="range" min="10" max="90" value="50">
+                </div>
+                <div>
+                  <h3 class="card-title">In-Clinic Teeth Whitening &amp; Scaling</h3>
+                  <p class="body-md" style="margin-top: 8px;">Three shades brighter with zero post-visit sensitivity.</p>
+                </div>
+              </div>
+            </article>
+
+            <article class="compare-card reveal">
+              <div class="compare-card__body">
+                <div class="compare-stage" data-comparison>
+                  <img class="compare-img" src="images/stitch/skin-after.webp" alt="Calm hydrated skin after HydraFacial session" width="1200" height="896" loading="lazy" decoding="async" onerror="if(!this.dataset.fallback)this.style.visibility='hidden'">
+                  <div class="compare-before-wrap">
+                    <img class="compare-img" src="images/stitch/skin-before.webp" alt="Skin texture before HydraFacial session" width="1200" height="896" loading="lazy" decoding="async" onerror="if(!this.dataset.fallback)this.style.visibility='hidden'">
+                  </div>
+                  <span class="compare-pill compare-pill--before">Before</span>
+                  <span class="compare-pill compare-pill--after">After 3 Sessions</span>
+                  <span class="compare-handle" aria-hidden="true"><svg class="icon" ><use href="#i-zoom"/></svg></span>
+                </div>
+                <div>
+                  <label class="compare-label" for="home-slider-skin">Slide to compare Skin Glow</label>
+                  <input class="compare-range" id="home-slider-skin" type="range" min="10" max="90" value="50">
+                </div>
+                <div>
+                  <h3 class="card-title">HydraFacial &amp; Barrier Renewal</h3>
+                  <p class="body-md" style="margin-top: 8px;">Calmer tone, refined pores, and balanced hydration.</p>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Specialist team teaser -->
+      <section class="section section--warm" aria-labelledby="home-doctors-title">
+        <div class="container">
+          <div class="section-head section-head--row reveal">
+            <div class="section-head__text">
+              <span class="eyebrow">Our Specialists</span>
+              <h2 class="section-title" id="home-doctors-title">Unhurried care from senior specialists.</h2>
+            </div>
+            <a class="btn btn-text" href="#/doctors">
+              <span>Meet the team</span>
+              <svg class="icon icon-md" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+          </div>
+
+          <div class="grid grid--3" style="margin-top: 32px;">
+            <article class="action-card reveal">
+              <div>
+                <div class="media-frame action-card__media action-card__media--tall media-frame--portrait">
+                  <img src="images/stitch/dr-ayesha.webp" alt="Portrait of Dr. Ayesha Rahman, lead dental surgeon, in a white lab coat" width="896" height="1200" loading="lazy" decoding="async" onerror="if(!this.dataset.fallback)this.style.visibility='hidden'">
+                  <div class="media-overlay" aria-hidden="true"></div>
+                </div>
+                <div class="action-card__body">
+                  <h3 class="card-title">Dr. Ayesha Rahman</h3>
+                  <span class="eyebrow">BDS, FCPS (Operative Dentistry)</span>
+                  <p class="body-md" style="margin-top: 8px;">12 years experience · Clear aligners, restorative dentistry, and implant planning.</p>
+                </div>
+              </div>
+              <footer class="action-card__footer">
+                <a class="btn btn-whatsapp btn-block" data-whatsapp="book" href="https://wa.me/923000000000?text=Hello%2C%20I%27d%20like%20to%20book%20an%20appointment." target="_blank" rel="noopener noreferrer">
+                  <svg class="icon icon-md" aria-hidden="true"><use href="#i-whatsapp"/></svg>
+                  <span>Book with Dr. Ayesha</span>
+                </a>
+              </footer>
+            </article>
+
+            <article class="action-card reveal">
+              <div>
+                <div class="media-frame action-card__media action-card__media--tall media-frame--portrait">
+                  <img src="images/stitch/dr-hamza.webp" alt="Portrait of Dr. Hamza Siddiqui, dermatologist, in a white lab coat" width="896" height="1200" loading="lazy" decoding="async" onerror="if(!this.dataset.fallback)this.style.visibility='hidden'">
+                  <div class="media-overlay" aria-hidden="true"></div>
+                </div>
+                <div class="action-card__body">
+                  <h3 class="card-title">Dr. Hamza Siddiqui</h3>
+                  <span class="eyebrow">MBBS, FCPS (Dermatology)</span>
+                  <p class="body-md" style="margin-top: 8px;">10 years experience · Acne management, scar revision, and laser procedures.</p>
+                </div>
+              </div>
+              <footer class="action-card__footer">
+                <a class="btn btn-whatsapp btn-block" data-whatsapp="book" href="https://wa.me/923000000000?text=Hello%2C%20I%27d%20like%20to%20book%20an%20appointment." target="_blank" rel="noopener noreferrer">
+                  <svg class="icon icon-md" aria-hidden="true"><use href="#i-whatsapp"/></svg>
+                  <span>Book with Dr. Hamza</span>
+                </a>
+              </footer>
+            </article>
+
+            <article class="action-card reveal">
+              <div>
+                <div class="media-frame action-card__media action-card__media--tall media-frame--portrait">
+                  <img src="images/stitch/dr-zoya.webp" alt="Portrait of Dr. Zoya Malik, aesthetic clinician, in a white lab coat" width="896" height="1200" loading="lazy" decoding="async" onerror="if(!this.dataset.fallback)this.style.visibility='hidden'">
+                  <div class="media-overlay" aria-hidden="true"></div>
+                </div>
+                <div class="action-card__body">
+                  <h3 class="card-title">Dr. Zoya Malik</h3>
+                  <span class="eyebrow">BDS, IPC (Aesthetic Medicine)</span>
+                  <p class="body-md" style="margin-top: 8px;">8 years experience · HydraFacial, skin glow protocols, and hair removal.</p>
+                </div>
+              </div>
+              <footer class="action-card__footer">
+                <a class="btn btn-whatsapp btn-block" data-whatsapp="book" href="https://wa.me/923000000000?text=Hello%2C%20I%27d%20like%20to%20book%20an%20appointment." target="_blank" rel="noopener noreferrer">
+                  <svg class="icon icon-md" aria-hidden="true"><use href="#i-whatsapp"/></svg>
+                  <span>Book with Dr. Zoya</span>
+                </a>
+              </footer>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Why choose us -->
+      <section class="section section--white" aria-labelledby="why-title">
+        <div class="container">
+          <div class="section-head reveal">
+            <span class="eyebrow">Why Choose Us</span>
+            <h2 class="section-title" id="why-title">Private-clinic standards at every step.</h2>
+          </div>
+          <div class="grid grid--3" style="margin-top: 32px;">
+            <article class="feature-card reveal">
+              <span class="feature-icon"><svg class="icon icon-lg" aria-hidden="true"><use href="#i-medical"/></svg></span>
+              <h3 class="card-title">Senior FCPS Specialists</h3>
+              <p class="body-md">Every consultation is led directly by a senior specialist—never handed off or rushed.</p>
+            </article>
+            <article class="feature-card reveal">
+              <span class="feature-icon"><svg class="icon icon-lg" aria-hidden="true"><use href="#i-receipt"/></svg></span>
+              <h3 class="card-title">Transparent Pricing</h3>
+              <p class="body-md">Clear treatment plans and exact costs confirmed before any procedure begins.</p>
+            </article>
+            <article class="feature-card reveal">
+              <span class="feature-icon"><svg class="icon icon-lg" aria-hidden="true"><use href="#i-schedule"/></svg></span>
+              <h3 class="card-title">Zero Waiting Friction</h3>
+              <p class="body-md">Private treatment suites and same-week slots confirmed directly on WhatsApp.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Featured testimonial + verified Google reviews -->
+      <section class="section section--warm" aria-labelledby="reviews-title">
+        <div class="container">
+          <div class="featured-quote reveal" id="reviews-title">
+            <span class="stars" aria-label="5 out of 5 stars">
+              <svg class="icon icon-md" aria-hidden="true"><use href="#i-star"/></svg>
+              <svg class="icon icon-md" aria-hidden="true"><use href="#i-star"/></svg>
+              <svg class="icon icon-md" aria-hidden="true"><use href="#i-star"/></svg>
+              <svg class="icon icon-md" aria-hidden="true"><use href="#i-star"/></svg>
+              <svg class="icon icon-md" aria-hidden="true"><use href="#i-star"/></svg>
+            </span>
+            <blockquote>“Same-day slot, no waiting around. The specialist explained each step and confirmed the cost before starting — calm, spotless, and completely transparent.”</blockquote>
+            <div class="gold-divider" aria-hidden="true"></div>
+            <p class="eyebrow">Mariam K. · Verified Google Review</p>
+          </div>
+
+          <div class="grid grid--3" style="margin-top: 48px;">
+            <blockquote class="review-card reveal">
+              <span class="stars" aria-label="5 out of 5 stars">
+                <svg class="icon icon-sm" aria-hidden="true"><use href="#i-star"/></svg>
+                <svg class="icon icon-sm" aria-hidden="true"><use href="#i-star"/></svg>
+                <svg class="icon icon-sm" aria-hidden="true"><use href="#i-star"/></svg>
+                <svg class="icon icon-sm" aria-hidden="true"><use href="#i-star"/></svg>
+                <svg class="icon icon-sm" aria-hidden="true"><use href="#i-star"/></svg>
+              </span>
+              <p class="review-quote">“Same-day slot, no waiting around. The dentist explained each step and confirmed the cost before starting.”</p>
+              <footer>Mariam K. <span>· Google Review</span></footer>
+            </blockquote>
+            <blockquote class="review-card reveal">
+              <span class="stars" aria-label="5 out of 5 stars">
+                <svg class="icon icon-sm" aria-hidden="true"><use href="#i-star"/></svg>
+                <svg class="icon icon-sm" aria-hidden="true"><use href="#i-star"/></svg>
+                <svg class="icon icon-sm" aria-hidden="true"><use href="#i-star"/></svg>
+                <svg class="icon icon-sm" aria-hidden="true"><use href="#i-star"/></svg>
+                <svg class="icon icon-sm" aria-hidden="true"><use href="#i-star"/></svg>
+              </span>
+              <p class="review-quote">“Clean clinic and a clear aligner plan laid out with no pressure. Everything was easy to follow from the first message.”</p>
+              <footer>Usman T. <span>· Google Review</span></footer>
+            </blockquote>
+            <blockquote class="review-card reveal">
+              <span class="stars" aria-label="5 out of 5 stars">
+                <svg class="icon icon-sm" aria-hidden="true"><use href="#i-star"/></svg>
+                <svg class="icon icon-sm" aria-hidden="true"><use href="#i-star"/></svg>
+                <svg class="icon icon-sm" aria-hidden="true"><use href="#i-star"/></svg>
+                <svg class="icon icon-sm" aria-hidden="true"><use href="#i-star"/></svg>
+                <svg class="icon icon-sm" aria-hidden="true"><use href="#i-star"/></svg>
+              </span>
+              <p class="review-quote">“My HydraFacial was calm and unhurried. They checked my skin sensitivity before choosing the products.”</p>
+              <footer>Hina S. <span>· Google Review</span></footer>
+            </blockquote>
+          </div>
+        </div>
+      </section>
+
+      <!-- Home FAQs -->
+      <section class="section section--white" aria-labelledby="home-faq-title">
+        <div class="container container--narrow">
+          <div class="section-head reveal">
+            <span class="eyebrow">Questions</span>
+            <h2 class="section-title" id="home-faq-title">Frequently asked questions</h2>
+          </div>
+          <div class="faq-list" style="margin-top: 32px;">
+            <div class="faq-item">
+              <button class="faq-trigger" type="button" aria-expanded="true" aria-controls="home-faq-1">
+                <span>How do I book an appointment on WhatsApp?</span>
+                <svg class="icon icon-lg faq-icon" aria-hidden="true"><use href="#i-chevron"/></svg>
+              </button>
+              <div class="faq-panel" id="home-faq-1">
+                <p>Tap any Book on WhatsApp button, share your preferred day and treatment, and our clinic coordinator will confirm your exact slot within minutes.</p>
+              </div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-trigger" type="button" aria-expanded="false" aria-controls="home-faq-2">
+                <span>Are treatment prices confirmed before starting?</span>
+                <svg class="icon icon-lg faq-icon" aria-hidden="true"><use href="#i-chevron"/></svg>
+              </button>
+              <div class="faq-panel" id="home-faq-2" hidden>
+                <p>Yes. Your specialist explains every step and confirms the full cost before any procedure begins—never any surprise charges.</p>
+              </div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-trigger" type="button" aria-expanded="false" aria-controls="home-faq-3">
+                <span>What are your clinic hours in Gulberg, Lahore?</span>
+                <svg class="icon icon-lg faq-icon" aria-hidden="true"><use href="#i-chevron"/></svg>
+              </button>
+              <div class="faq-panel" id="home-faq-3" hidden>
+                <p>We are open Monday through Saturday, 11:00 AM – 9:00 PM, and closed on Sunday.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Final booking banner -->
+      <section class="section section--warm" aria-labelledby="home-cta-title">
+        <div class="container">
+          <div class="cta-banner reveal">
+            <div class="cta-banner__text">
+              <span class="eyebrow eyebrow--dark">Private Appointments</span>
+              <h2 class="section-title" id="home-cta-title">Book a Private Consultation</h2>
+              <p class="body-lead body-lead--dark">Choose a slot that works for you — we’ll confirm the details on WhatsApp.</p>
+            </div>
+            <div class="cta-banner__actions">
+              <a class="btn btn-whatsapp" data-whatsapp="book" href="https://wa.me/923000000000?text=Hello%2C%20I%27d%20like%20to%20book%20an%20appointment." target="_blank" rel="noopener noreferrer">
+                <svg class="icon icon-md" aria-hidden="true"><use href="#i-whatsapp"/></svg>
+                <span>Book on WhatsApp</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- ==================== PAGE 2: TREATMENTS ==================== -->
+    <div class="page" data-page="treatments" hidden>
+      <section class="page-hero section--white">
+        <div class="container page-hero__inner">
+          <p class="eyebrow eyebrow--badge"><span class="eyebrow-dot" aria-hidden="true"></span>Dental &amp; Dermatology Services</p>
+          <h1 class="display-title">Treatments tailored to what you need.</h1>
+          <p class="body-lead">Every visit begins with an unhurried specialist consultation and transparent pricing confirmed before treatment starts. Every treatment is explained before it begins, with an upfront price range and estimated time. Message us directly to confirm your exact plan.</p>
+        </div>
+      </section>
+
+      <section class="section section--warm" aria-label="Treatment menu">
+        <div class="container">
+          <div class="filter-bar reveal">
+            <div class="filter-tabs" role="tablist" aria-label="Treatment categories">
+              <button class="filter-tab" type="button" role="tab" data-filter="all" aria-selected="true" tabindex="0">All Treatments</button>
+              <button class="filter-tab" type="button" role="tab" data-filter="dental" aria-selected="false" tabindex="-1">Dental Care</button>
+              <button class="filter-tab" type="button" role="tab" data-filter="skin" aria-selected="false" tabindex="-1">Skin &amp; Laser</button>
+            </div>
+            <p class="filter-count" id="filter-count" aria-live="polite">Showing 6 treatments</p>
+          </div>
+
+          <div class="grid grid--3" id="treatment-menu" style="margin-top: 32px;">
+            <article class="action-card detail-card reveal" data-category="dental">
+              <div>
+                <div class="media-frame action-card__media">
+                  <img src="images/stitch/dental-whitening.webp" alt="Teeth Whitening and Scaling" width="1200" height="896" loading="lazy" decoding="async" onerror="if(!this.dataset.fallback)this.style.visibility='hidden'">
+                  <div class="media-overlay" aria-hidden="true"></div>
+                </div>
+                <div class="action-card__body">
+                  <span class="category-pill">Dental Care</span>
+                  <h2 class="card-title">Teeth Whitening &amp; Scaling</h2>
+                  <p class="body-md">In-clinic cleaning and polishing that lifts everyday stains and leaves teeth visibly brighter. Includes a quick gum and enamel check.</p>
+                  <dl class="meta-row">
+                    <div><dt>Duration</dt><dd>45 mins</dd></div>
+                    <div><dt>Starting range</dt><dd>PKR 8,000 – 14,000</dd></div>
+                  </dl>
+                </div>
+              </div>
+              <footer class="action-card__footer">
+                <a class="btn btn-whatsapp btn-block" data-whatsapp="book-treatment:Teeth Whitening &amp; Scaling" href="https://wa.me/923000000000?text=Hello%2C%20I%27d%20like%20to%20book%20an%20appointment." target="_blank" rel="noopener noreferrer">
+                  <svg class="icon icon-md" aria-hidden="true"><use href="#i-whatsapp"/></svg>
+                  <span>Book this treatment</span>
+                </a>
+              </footer>
+            </article>
+
+            <article class="action-card detail-card reveal" data-category="dental">
+              <div>
+                <div class="media-frame action-card__media">
+                  <img src="images/stitch/clear-aligners.webp" alt="Braces and Clear Aligners" width="1200" height="896" loading="lazy" decoding="async" onerror="if(!this.dataset.fallback)this.style.visibility='hidden'">
+                  <div class="media-overlay" aria-hidden="true"></div>
+                </div>
+                <div class="action-card__body">
+                  <span class="category-pill">Dental Care</span>
+                  <h2 class="card-title">Braces &amp; Clear Aligners</h2>
+                  <p class="body-md">A structured alignment plan using braces or discreet clear trays, mapped around your bite with regular progress reviews.</p>
+                  <dl class="meta-row">
+                    <div><dt>Duration</dt><dd>30 mins consult</dd></div>
+                    <div><dt>Starting range</dt><dd>PKR 15,000 – 45,000</dd></div>
+                  </dl>
+                </div>
+              </div>
+              <footer class="action-card__footer">
+                <a class="btn btn-whatsapp btn-block" data-whatsapp="book-treatment:Braces &amp; Clear Aligners" href="https://wa.me/923000000000?text=Hello%2C%20I%27d%20like%20to%20book%20an%20appointment." target="_blank" rel="noopener noreferrer">
+                  <svg class="icon icon-md" aria-hidden="true"><use href="#i-whatsapp"/></svg>
+                  <span>Book this treatment</span>
+                </a>
+              </footer>
+            </article>
+
+            <article class="action-card detail-card reveal" data-category="dental">
+              <div>
+                <div class="media-frame action-card__media">
+                  <img src="images/stitch/implants.webp" alt="Dental Implants" width="1200" height="896" loading="lazy" decoding="async" onerror="if(!this.dataset.fallback)this.style.visibility='hidden'">
+                  <div class="media-overlay" aria-hidden="true"></div>
+                </div>
+                <div class="action-card__body">
+                  <span class="category-pill">Dental Care</span>
+                  <h2 class="card-title">Dental Implants</h2>
+                  <p class="body-md">Permanent replacement for missing teeth, planned with digital imaging for a secure fit that looks and feels natural.</p>
+                  <dl class="meta-row">
+                    <div><dt>Duration</dt><dd>60 mins</dd></div>
+                    <div><dt>Starting range</dt><dd>PKR 45,000 – 90,000</dd></div>
+                  </dl>
+                </div>
+              </div>
+              <footer class="action-card__footer">
+                <a class="btn btn-whatsapp btn-block" data-whatsapp="book-treatment:Dental Implants" href="https://wa.me/923000000000?text=Hello%2C%20I%27d%20like%20to%20book%20an%20appointment." target="_blank" rel="noopener noreferrer">
+                  <svg class="icon icon-md" aria-hidden="true"><use href="#i-whatsapp"/></svg>
+                  <span>Book this treatment</span>
+                </a>
+              </footer>
+            </article>
+
+            <article class="action-card detail-card reveal" data-category="skin">
+              <div>
+                <div class="media-frame action-card__media">
+                  <img src="images/stitch/hydrafacial.webp" alt="HydraFacial and Skin Glow" width="1200" height="896" loading="lazy" decoding="async" onerror="if(!this.dataset.fallback)this.style.visibility='hidden'">
+                  <div class="media-overlay" aria-hidden="true"></div>
+                </div>
+                <div class="action-card__body">
+                  <span class="category-pill category-pill--sand">Skin &amp; Laser</span>
+                  <h2 class="card-title">HydraFacial &amp; Skin Glow</h2>
+                  <p class="body-md">A gentle multi-step cleanse, extractions, and hydration tailored to your skin type, with no downtime afterwards.</p>
+                  <dl class="meta-row">
+                    <div><dt>Duration</dt><dd>50 mins</dd></div>
+                    <div><dt>Starting range</dt><dd>PKR 9,000 – 16,000</dd></div>
+                  </dl>
+                </div>
+              </div>
+              <footer class="action-card__footer">
+                <a class="btn btn-whatsapp btn-block" data-whatsapp="book-treatment:HydraFacial &amp; Skin Glow" href="https://wa.me/923000000000?text=Hello%2C%20I%27d%20like%20to%20book%20an%20appointment." target="_blank" rel="noopener noreferrer">
+                  <svg class="icon icon-md" aria-hidden="true"><use href="#i-whatsapp"/></svg>
+                  <span>Book this treatment</span>
+                </a>
+              </footer>
+            </article>
+
+            <article class="action-card detail-card reveal" data-category="skin">
+              <div>
+                <div class="media-frame action-card__media">
+                  <img src="images/stitch/acne-skin.webp" alt="Acne and Scar Treatment" width="1200" height="896" loading="lazy" decoding="async" onerror="if(!this.dataset.fallback)this.style.visibility='hidden'">
+                  <div class="media-overlay" aria-hidden="true"></div>
+                </div>
+                <div class="action-card__body">
+                  <span class="category-pill category-pill--sand">Skin &amp; Laser</span>
+                  <h2 class="card-title">Acne &amp; Scar Treatment</h2>
+                  <p class="body-md">Targeted clinical care to calm active breakouts and gradually soften post-acne marks, with a home routine you can keep.</p>
+                  <dl class="meta-row">
+                    <div><dt>Duration</dt><dd>40 mins</dd></div>
+                    <div><dt>Starting range</dt><dd>PKR 7,000 – 15,000</dd></div>
+                  </dl>
+                </div>
+              </div>
+              <footer class="action-card__footer">
+                <a class="btn btn-whatsapp btn-block" data-whatsapp="book-treatment:Acne &amp; Scar Treatment" href="https://wa.me/923000000000?text=Hello%2C%20I%27d%20like%20to%20book%20an%20appointment." target="_blank" rel="noopener noreferrer">
+                  <svg class="icon icon-md" aria-hidden="true"><use href="#i-whatsapp"/></svg>
+                  <span>Book this treatment</span>
+                </a>
+              </footer>
+            </article>
+
+            <article class="action-card detail-card reveal" data-category="skin">
+              <div>
+                <div class="media-frame action-card__media">
+                  <img src="images/stitch/laser.webp" alt="Laser Hair Removal" width="1200" height="896" loading="lazy" decoding="async" onerror="if(!this.dataset.fallback)this.style.visibility='hidden'">
+                  <div class="media-overlay" aria-hidden="true"></div>
+                </div>
+                <div class="action-card__body">
+                  <span class="category-pill category-pill--sand">Skin &amp; Laser</span>
+                  <h2 class="card-title">Laser Hair Removal</h2>
+                  <p class="body-md">Precise, session-based hair reduction with cooling comfort for face and body areas, spaced safely for your skin tone.</p>
+                  <dl class="meta-row">
+                    <div><dt>Duration</dt><dd>30–60 mins</dd></div>
+                    <div><dt>Starting range</dt><dd>PKR 6,000 – 18,000</dd></div>
+                  </dl>
+                </div>
+              </div>
+              <footer class="action-card__footer">
+                <a class="btn btn-whatsapp btn-block" data-whatsapp="book-treatment:Laser Hair Removal" href="https://wa.me/923000000000?text=Hello%2C%20I%27d%20like%20to%20book%20an%20appointment." target="_blank" rel="noopener noreferrer">
+                  <svg class="icon icon-md" aria-hidden="true"><use href="#i-whatsapp"/></svg>
+                  <span>Book this treatment</span>
+                </a>
+              </footer>
+            </article>
+          </div>
+
+          <div class="section-cta">
+            <a class="btn btn-whatsapp" href="#/contact">
+              <svg class="icon icon-md" aria-hidden="true"><use href="#i-whatsapp"/></svg>
+              <span>Book a Consultation</span>
+            </a>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- ==================== PAGE 3: DOCTORS & CLINIC ==================== -->
+    <div class="page" data-page="doctors" hidden>
+      <section class="page-hero section--white">
+        <div class="container page-hero__inner">
+          <p class="eyebrow eyebrow--badge"><span class="eyebrow-dot" aria-hidden="true"></span>Medical &amp; Dental Team</p>
+          <h1 class="display-title">Specialists who take time to listen.</h1>
+          <p class="body-lead">Every consultation is led by a senior specialist—never rushed, and always explained clearly before any procedure. We keep things straightforward: qualified specialists, strict hygiene, and the full cost agreed before any treatment begins.</p>
+        </div>
+      </section>
+
+      <section class="section section--warm" aria-labelledby="specialists-title">
+        <div class="container">
+          <div class="section-head reveal">
+            <span class="eyebrow">Specialist Team</span>
+            <h2 class="section-title" id="specialists-title">Meet the people treating you.</h2>
+          </div>
+          <div class="grid grid--3" style="margin-top: 32px;">
+            <article class="action-card reveal">
+              <div>
+                <div class="media-frame action-card__media action-card__media--tall media-frame--portrait">
+                  <img src="images/stitch/dr-ayesha.webp" alt="Portrait of Dr. Ayesha Rahman, lead dental surgeon, in a white lab coat" width="896" height="1200" loading="lazy" decoding="async" onerror="if(!this.dataset.fallback)this.style.visibility='hidden'">
+                  <div class="media-overlay" aria-hidden="true"></div>
+                </div>
+                <div class="action-card__body">
+                  <span class="category-pill category-pill--gold">12 Years Experience</span>
+                  <h2 class="card-title">Dr. Ayesha Rahman</h2>
+                  <span class="eyebrow">BDS, FCPS (Operative Dentistry)</span>
+                  <p class="body-md" style="margin-top: 8px;">Specializes in clear aligners, restorative dentistry, and implant planning.</p>
+                </div>
+              </div>
+              <footer class="action-card__footer">
+                <a class="btn btn-whatsapp btn-block" data-whatsapp="book" href="https://wa.me/923000000000?text=Hello%2C%20I%27d%20like%20to%20book%20an%20appointment." target="_blank" rel="noopener noreferrer">
+                  <svg class="icon icon-md" aria-hidden="true"><use href="#i-whatsapp"/></svg>
+                  <span>Book with Dr. Ayesha</span>
+                </a>
+              </footer>
+            </article>
+
+            <article class="action-card reveal">
+              <div>
+                <div class="media-frame action-card__media action-card__media--tall media-frame--portrait">
+                  <img src="images/stitch/dr-hamza.webp" alt="Portrait of Dr. Hamza Siddiqui, dermatologist, in a white lab coat" width="896" height="1200" loading="lazy" decoding="async" onerror="if(!this.dataset.fallback)this.style.visibility='hidden'">
+                  <div class="media-overlay" aria-hidden="true"></div>
+                </div>
+                <div class="action-card__body">
+                  <span class="category-pill category-pill--gold">10 Years Experience</span>
+                  <h2 class="card-title">Dr. Hamza Siddiqui</h2>
+                  <span class="eyebrow">MBBS, FCPS (Dermatology)</span>
+                  <p class="body-md" style="margin-top: 8px;">Focuses on acne management, scar revision, and evidence-based laser care.</p>
+                </div>
+              </div>
+              <footer class="action-card__footer">
+                <a class="btn btn-whatsapp btn-block" data-whatsapp="book" href="https://wa.me/923000000000?text=Hello%2C%20I%27d%20like%20to%20book%20an%20appointment." target="_blank" rel="noopener noreferrer">
+                  <svg class="icon icon-md" aria-hidden="true"><use href="#i-whatsapp"/></svg>
+                  <span>Book with Dr. Hamza</span>
+                </a>
+              </footer>
+            </article>
+
+            <article class="action-card reveal">
+              <div>
+                <div class="media-frame action-card__media action-card__media--tall media-frame--portrait">
+                  <img src="images/stitch/dr-zoya.webp" alt="Portrait of Dr. Zoya Malik, aesthetic clinician, in a white lab coat" width="896" height="1200" loading="lazy" decoding="async" onerror="if(!this.dataset.fallback)this.style.visibility='hidden'">
+                  <div class="media-overlay" aria-hidden="true"></div>
+                </div>
+                <div class="action-card__body">
+                  <span class="category-pill category-pill--gold">8 Years Experience</span>
+                  <h2 class="card-title">Dr. Zoya Malik</h2>
+                  <span class="eyebrow">BDS, IPC (Aesthetic Medicine)</span>
+                  <p class="body-md" style="margin-top: 8px;">HydraFacial, skin glow protocols, and comfortable hair removal.</p>
+                </div>
+              </div>
+              <footer class="action-card__footer">
+                <a class="btn btn-whatsapp btn-block" data-whatsapp="book" href="https://wa.me/923000000000?text=Hello%2C%20I%27d%20like%20to%20book%20an%20appointment." target="_blank" rel="noopener noreferrer">
+                  <svg class="icon icon-md" aria-hidden="true"><use href="#i-whatsapp"/></svg>
+                  <span>Book with Dr. Zoya</span>
+                </a>
+              </footer>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Our approach -->
+      <section class="section section--white" aria-labelledby="approach-title">
+        <div class="container">
+          <div class="section-head reveal">
+            <span class="eyebrow">Our Approach</span>
+            <h2 class="section-title" id="approach-title">Three things we don't compromise on.</h2>
+          </div>
+          <div class="grid grid--3" style="margin-top: 32px;">
+            <article class="feature-card reveal">
+              <span class="feature-icon"><svg class="icon icon-lg" aria-hidden="true"><use href="#i-medical"/></svg></span>
+              <h3 class="card-title">Trust</h3>
+              <p class="body-md">We recommend only what fits your concern, and explain the alternatives — including doing nothing — before you decide.</p>
+            </article>
+            <article class="feature-card reveal">
+              <span class="feature-icon"><svg class="icon icon-lg" aria-hidden="true"><use href="#i-sterile"/></svg></span>
+              <h3 class="card-title">Hygiene</h3>
+              <p class="body-md">Sterilized instruments, single-use disposables, and sanitized rooms between every single appointment.</p>
+            </article>
+            <article class="feature-card reveal">
+              <span class="feature-icon"><svg class="icon icon-lg" aria-hidden="true"><use href="#i-receipt"/></svg></span>
+              <h3 class="card-title">Transparent pricing</h3>
+              <p class="body-md">Clear ranges shared on WhatsApp, followed by an itemized plan before treatment starts. No surprise add-ons.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Clinic standards -->
+      <section class="section section--sand" aria-labelledby="standards-title">
+        <div class="container">
+          <div class="section-head reveal">
+            <span class="eyebrow">Clinic Standards</span>
+            <h2 class="section-title" id="standards-title">A calm space, built around safety.</h2>
+          </div>
+          <div class="grid grid--3" style="margin-top: 32px;">
+            <article class="feature-card reveal">
+              <span class="feature-icon"><svg class="icon icon-lg" aria-hidden="true"><use href="#i-sterile"/></svg></span>
+              <h3 class="card-title">Sterilized Equipment</h3>
+              <p class="body-md">Autoclaved instruments and sealed single-use packs opened in front of you.</p>
+            </article>
+            <article class="feature-card reveal">
+              <span class="feature-icon"><svg class="icon icon-lg" aria-hidden="true"><use href="#i-tech"/></svg></span>
+              <h3 class="card-title">Modern Tech &amp; Digital X-Ray</h3>
+              <p class="body-md">Low-dose digital imaging for accurate planning and faster consultations.</p>
+            </article>
+            <article class="feature-card reveal">
+              <span class="feature-icon"><svg class="icon icon-lg" aria-hidden="true"><use href="#i-room"/></svg></span>
+              <h3 class="card-title">Private Consultation Rooms</h3>
+              <p class="body-md">One patient at a time, with quiet rooms and no crowded waiting area.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Clinic gallery -->
+      <section class="section section--warm" aria-labelledby="gallery-title">
+        <div class="container">
+          <div class="section-head reveal">
+            <span class="eyebrow">Inside the Clinic</span>
+            <h2 class="section-title" id="gallery-title">Designed to feel calm from the moment you arrive.</h2>
+          </div>
+          <div class="grid grid--2" style="margin-top: 32px;">
+            <figure class="action-card reveal" style="padding: 12px;">
+              <div class="media-frame" style="height: 260px;">
+                <img src="images/reception.webp" alt="Bright reception and waiting lounge with comfortable seating" width="900" height="563" loading="lazy" decoding="async" onerror="if(!this.dataset.fallback)this.style.visibility='hidden'">
+              </div>
+              <figcaption class="body-md" style="padding: 16px 8px 4px; font-weight: 500;">Reception &amp; waiting lounge</figcaption>
+            </figure>
+            <figure class="action-card reveal" style="padding: 12px;">
+              <div class="media-frame" style="height: 260px;">
+                <img src="images/consultation-room.webp" alt="Modern private consultation room with digital X-ray display" width="900" height="563" loading="lazy" decoding="async" onerror="if(!this.dataset.fallback)this.style.visibility='hidden'">
+              </div>
+              <figcaption class="body-md" style="padding: 16px 8px 4px; font-weight: 500;">Private consultation room</figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- ==================== PAGE 4: RESULTS & FAQs ==================== -->
+    <div class="page" data-page="results" hidden>
+      <section class="page-hero section--warm">
+        <div class="container page-hero__inner">
+          <p class="eyebrow eyebrow--badge"><span class="eyebrow-dot" aria-hidden="true"></span>Verified Clinical Outcomes</p>
+          <h1 class="display-title">Before &amp; After Results</h1>
+          <p class="body-lead">Drag the comparison slider on each case below to inspect natural, unretouched patient progress. A look at the treatments people ask about most, plus straightforward answers before you book. Illustrative comparisons — replace with consented patient photographs. Individual results vary.</p>
+        </div>
+      </section>
+
+      <section class="section section--dark" aria-labelledby="results-title">
+        <div class="container">
+          <div class="section-head section-head--dark reveal">
+            <span class="eyebrow eyebrow--dark">Before &amp; After</span>
+            <h2 class="section-title" id="results-title">What progress can look like.</h2>
+          </div>
+
+          <div class="grid grid--3" style="margin-top: 32px;">
+            <article class="compare-card reveal">
+              <div class="compare-card__body">
+                <div class="compare-stage" data-comparison>
+                  <img class="compare-img" src="images/stitch/smile-after.webp" alt="Brighter smile after whitening and scaling" width="1200" height="896" loading="lazy" decoding="async" onerror="if(!this.dataset.fallback)this.style.visibility='hidden'">
+                  <div class="compare-before-wrap">
+                    <img class="compare-img" src="images/stitch/smile-before.webp" alt="Natural smile before whitening treatment" width="1200" height="896" loading="lazy" decoding="async" onerror="if(!this.dataset.fallback)this.style.visibility='hidden'">
+                  </div>
+                  <span class="compare-pill compare-pill--before">Before</span>
+                  <span class="compare-pill compare-pill--after">After</span>
+                  <span class="compare-handle" aria-hidden="true"><svg class="icon"><use href="#i-zoom"/></svg></span>
+                </div>
+                <div>
+                  <label class="compare-label" for="slider-dental">Slide to compare Dental Whitening</label>
+                  <input class="compare-range" id="slider-dental" type="range" min="10" max="90" value="50">
+                </div>
+                <div>
+                  <span class="category-pill">Smile Whitening</span>
+                  <h3 class="card-title" style="margin-top: 8px;">Teeth Whitening &amp; Ultrasonic Scaling</h3>
+                  <p class="body-md" style="margin-top: 8px;">Single-visit scaling &amp; polish · 45 mins</p>
+                </div>
+              </div>
+              <a class="btn btn-whatsapp btn-block" data-whatsapp="book-treatment:Teeth Whitening &amp; Scaling" href="https://wa.me/923000000000?text=Hello%2C%20I%27d%20like%20to%20book%20an%20appointment." target="_blank" rel="noopener noreferrer">
+                <svg class="icon icon-md" aria-hidden="true"><use href="#i-whatsapp"/></svg>
+                <span>Book this treatment</span>
+              </a>
+            </article>
+
+            <article class="compare-card reveal">
+              <div class="compare-card__body">
+                <div class="compare-stage" data-comparison>
+                  <img class="compare-img" src="images/aligners-after.webp" alt="Straight, even smile after aligner treatment" width="600" height="750" loading="lazy" decoding="async" onerror="if(!this.dataset.fallback)this.style.visibility='hidden'">
+                  <div class="compare-before-wrap">
+                    <img class="compare-img" src="images/whitening-consult.webp" alt="Initial orthodontic consultation before clear aligners" width="600" height="750" loading="lazy" decoding="async" onerror="if(!this.dataset.fallback)this.style.visibility='hidden'">
+                  </div>
+                  <span class="compare-pill compare-pill--before">Before</span>
+                  <span class="compare-pill compare-pill--after">After</span>
+                  <span class="compare-handle" aria-hidden="true"><svg class="icon"><use href="#i-zoom"/></svg></span>
+                </div>
+                <div>
+                  <label class="compare-label" for="slider-aligners">Slide to compare Clear Aligners</label>
+                  <input class="compare-range" id="slider-aligners" type="range" min="10" max="90" value="50">
+                </div>
+                <div>
+                  <span class="category-pill">Clear Aligners</span>
+                  <h3 class="card-title" style="margin-top: 8px;">Planned Alignment</h3>
+                  <p class="body-md" style="margin-top: 8px;">Planned alignment · timeline varies by case</p>
+                </div>
+              </div>
+              <a class="btn btn-whatsapp btn-block" data-whatsapp="book-treatment:Braces &amp; Clear Aligners" href="https://wa.me/923000000000?text=Hello%2C%20I%27d%20like%20to%20book%20an%20appointment." target="_blank" rel="noopener noreferrer">
+                <svg class="icon icon-md" aria-hidden="true"><use href="#i-whatsapp"/></svg>
+                <span>Book this treatment</span>
+              </a>
+            </article>
+
+            <article class="compare-card reveal">
+              <div class="compare-card__body">
+                <div class="compare-stage" data-comparison>
+                  <img class="compare-img" src="images/stitch/skin-after.webp" alt="Calm, refreshed complexion after a HydraFacial" width="1200" height="896" loading="lazy" decoding="async" onerror="if(!this.dataset.fallback)this.style.visibility='hidden'">
+                  <div class="compare-before-wrap">
+                    <img class="compare-img" src="images/stitch/skin-before.webp" alt="Skin assessment before HydraFacial treatment" width="1200" height="896" loading="lazy" decoding="async" onerror="if(!this.dataset.fallback)this.style.visibility='hidden'">
+                  </div>
+                  <span class="compare-pill compare-pill--before">Before</span>
+                  <span class="compare-pill compare-pill--after">After</span>
+                  <span class="compare-handle" aria-hidden="true"><svg class="icon"><use href="#i-zoom"/></svg></span>
+                </div>
+                <div>
+                  <label class="compare-label" for="slider-skin">Slide to compare Skin Glow</label>
+                  <input class="compare-range" id="slider-skin" type="range" min="10" max="90" value="50">
+                </div>
+                <div>
+                  <span class="category-pill category-pill--sand">Skin Glow</span>
+                  <h3 class="card-title" style="margin-top: 8px;">HydraFacial &amp; Barrier Renewal</h3>
+                  <p class="body-md" style="margin-top: 8px;">HydraFacial &amp; hydration · 50 mins</p>
+                </div>
+              </div>
+              <a class="btn btn-whatsapp btn-block" data-whatsapp="book-treatment:HydraFacial &amp; Skin Glow" href="https://wa.me/923000000000?text=Hello%2C%20I%27d%20like%20to%20book%20an%20appointment." target="_blank" rel="noopener noreferrer">
+                <svg class="icon icon-md" aria-hidden="true"><use href="#i-whatsapp"/></svg>
+                <span>Book this treatment</span>
+              </a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--white" aria-labelledby="faq-title">
+        <div class="container container--narrow">
+          <div class="section-head reveal">
+            <span class="eyebrow">FAQs</span>
+            <h2 class="section-title" id="faq-title">Common questions, answered.</h2>
+          </div>
+
+          <div class="faq-list" style="margin-top: 32px;">
+            <div class="faq-item">
+              <button class="faq-trigger" type="button" aria-expanded="false" aria-controls="faq-1">
+                <span>Do you offer payment plans?</span>
+                <svg class="icon icon-lg faq-icon" aria-hidden="true"><use href="#i-chevron"/></svg>
+              </button>
+              <div class="faq-panel" id="faq-1" hidden>
+                <p>Yes. For longer treatments such as braces, clear aligners, and implants, we can split fees into agreed installments. You'll see the full cost breakdown before you start — ask our team on WhatsApp for current options.</p>
+              </div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-trigger" type="button" aria-expanded="false" aria-controls="faq-2">
+                <span>Is the first consultation free?</span>
+                <svg class="icon icon-lg faq-icon" aria-hidden="true"><use href="#i-chevron"/></svg>
+              </button>
+              <div class="faq-panel" id="faq-2" hidden>
+                <p>Consultation fees vary by treatment and are always confirmed upfront on WhatsApp before you visit. There are no surprise charges at the clinic.</p>
+              </div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-trigger" type="button" aria-expanded="false" aria-controls="faq-3">
+                <span>How do I reschedule?</span>
+                <svg class="icon icon-lg faq-icon" aria-hidden="true"><use href="#i-chevron"/></svg>
+              </button>
+              <div class="faq-panel" id="faq-3" hidden>
+                <p>Send us a WhatsApp message at least 4 hours before your slot and we'll move it to the next available time that suits you.</p>
+              </div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-trigger" type="button" aria-expanded="false" aria-controls="faq-4">
+                <span>What safety protocols do you follow?</span>
+                <svg class="icon icon-lg faq-icon" aria-hidden="true"><use href="#i-chevron"/></svg>
+              </button>
+              <div class="faq-panel" id="faq-4" hidden>
+                <p>All reusable instruments are sterilized between patients, single-use disposables are used where appropriate, and treatment rooms are sanitized after every appointment.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="section-cta">
+            <a class="btn btn-whatsapp" href="#/contact">
+              <svg class="icon icon-md" aria-hidden="true"><use href="#i-whatsapp"/></svg>
+              <span>Book Your Visit</span>
+            </a>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- ==================== PAGE 5: CONTACT & BOOKING ==================== -->
+    <div class="page" data-page="contact" hidden>
+      <section class="page-hero page-hero--contact section--white">
+        <div class="container contact-layout">
+          <div class="page-hero__inner">
+            <p class="eyebrow eyebrow--badge"><span class="eyebrow-dot" aria-hidden="true"></span>Direct Appointment Booking</p>
+            <h1 class="display-title">Contact &amp; Book on WhatsApp</h1>
+            <p class="body-lead">Message us directly for same-week slots, treatment pricing, or specialist availability. Pick a treatment and preferred time — we'll confirm the details with you on WhatsApp.</p>
+          </div>
+          <div class="direct-wa-card">
+            <span class="eyebrow eyebrow--dark">Direct WhatsApp</span>
+            <p class="mono" data-clinic-phone>+92 300 000 0000</p>
+            <p class="body-md body-md--dark">Message us directly for any question. Instant replies during clinic hours.</p>
+            <a class="btn btn-whatsapp btn-block" data-whatsapp="book" href="https://wa.me/923000000000?text=Hello%2C%20I%27d%20like%20to%20book%20an%20appointment." target="_blank" rel="noopener noreferrer">
+              <svg class="icon icon-md" aria-hidden="true"><use href="#i-whatsapp"/></svg>
+              <span>Book on WhatsApp</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--warm" aria-labelledby="booking-form-title">
+        <div class="container contact-layout">
+          <form class="booking-card" id="booking-form" novalidate>
+            <h2 class="section-title" id="booking-form-title">Request a Consultation Slot</h2>
+
+            <div class="field">
+              <label class="field-label" for="patient-name">Patient Name <span class="required" aria-hidden="true">*</span></label>
+              <input class="text-input" id="patient-name" name="name" type="text" autocomplete="name" placeholder="Your full name" required maxlength="80">
+            </div>
+
+            <fieldset class="field">
+              <legend class="field-label">Select Treatment <span class="required" aria-hidden="true">*</span></legend>
+              <div class="pill-group">
+                <label class="pill-option"><input type="radio" name="treatment" value="Teeth Whitening &amp; Scaling"><span class="pill">Teeth Whitening &amp; Scaling</span></label>
+                <label class="pill-option"><input type="radio" name="treatment" value="Braces &amp; Clear Aligners"><span class="pill">Braces &amp; Clear Aligners</span></label>
+                <label class="pill-option"><input type="radio" name="treatment" value="Dental Implants"><span class="pill">Dental Implants</span></label>
+                <label class="pill-option"><input type="radio" name="treatment" value="HydraFacial &amp; Skin Glow"><span class="pill">HydraFacial &amp; Skin Glow</span></label>
+                <label class="pill-option"><input type="radio" name="treatment" value="Acne &amp; Scar Treatment"><span class="pill">Acne &amp; Scar Treatment</span></label>
+                <label class="pill-option"><input type="radio" name="treatment" value="Laser Hair Removal"><span class="pill">Laser Hair Removal</span></label>
+              </div>
+            </fieldset>
+
+            <fieldset class="field">
+              <legend class="field-label">Preferred Day / Time <span class="required" aria-hidden="true">*</span></legend>
+              <div class="choice-grid">
+                <div>
+                  <span class="eyebrow" id="day-label" style="margin-bottom: 8px;">Day</span>
+                  <div class="pill-group" role="group" aria-labelledby="day-label">
+                    <label class="pill-option"><input type="radio" name="day" value="Today"><span class="pill">Today</span></label>
+                    <label class="pill-option"><input type="radio" name="day" value="Tomorrow"><span class="pill">Tomorrow</span></label>
+                    <label class="pill-option"><input type="radio" name="day" value="This Week"><span class="pill">This Week</span></label>
+                  </div>
+                </div>
+                <div>
+                  <span class="eyebrow" id="time-label" style="margin-bottom: 8px;">Time</span>
+                  <div class="pill-group" role="group" aria-labelledby="time-label">
+                    <label class="pill-option"><input type="radio" name="time" value="Morning"><span class="pill">Morning</span></label>
+                    <label class="pill-option"><input type="radio" name="time" value="Evening"><span class="pill">Evening</span></label>
+                  </div>
+                </div>
+              </div>
+            </fieldset>
+
+            <div class="field">
+              <label class="field-label" for="patient-notes">Phone / Notes <span class="optional">(optional)</span></label>
+              <input class="text-input" id="patient-notes" name="notes" type="text" placeholder="Phone number or anything you'd like us to know" maxlength="200">
+            </div>
+
+            <p class="form-error" id="form-error" role="alert" hidden></p>
+
+            <div>
+              <button class="btn btn-whatsapp btn-block" type="submit">
+                <svg class="icon icon-md" aria-hidden="true"><use href="#i-whatsapp"/></svg>
+                <span>Confirm Slot via WhatsApp</span>
+              </button>
+              <p class="form-note" id="form-status" style="margin-top: 12px;">Opens WhatsApp with your details ready to send. No account or payment needed.</p>
+            </div>
+          </form>
+
+          <aside class="contact-info" aria-label="Clinic information">
+            <div class="info-card info-card__photo">
+              <div class="media-frame">
+                <img src="images/stitch/hero-clinic.webp" alt="Aurelia Clinic interior" width="1200" height="896" loading="lazy" decoding="async" onerror="if(!this.dataset.fallback)this.style.visibility='hidden'">
+                <div class="media-overlay" aria-hidden="true"></div>
+              </div>
+            </div>
+
+            <div class="info-card">
+              <span class="eyebrow">Clinic Hours</span>
+              <p class="info-value info-value--mono" data-clinic-hours>Mon–Sat, 11:00 AM – 9:00 PM</p>
+              <p class="info-note">Sunday closed</p>
+            </div>
+
+            <div class="info-card">
+              <span class="eyebrow">Direct WhatsApp</span>
+              <p class="info-value">
+                <a class="phone-link" data-whatsapp="inquiry" data-clinic-phone href="https://wa.me/923000000000?text=Hello%2C%20I%27d%20like%20to%20book%20an%20appointment." target="_blank" rel="noopener noreferrer">+92 300 000 0000</a>
+              </p>
+              <p class="info-note">Message us directly for any question.</p>
+            </div>
+
+            <div class="info-card">
+              <span class="eyebrow">Visit Us</span>
+              <p class="info-value" data-clinic-address>123 Main Boulevard, Gulberg, Lahore</p>
+              <div class="map-card" role="img" aria-label="Map placeholder for clinic location">
+                <div class="map-grid" aria-hidden="true">
+                  <span></span><span></span><span></span><span></span><span></span><span></span>
+                  <span></span><span></span><span></span><span></span><span></span><span></span>
+                  <span></span><span></span><span></span><span></span><span></span><span></span>
+                  <span></span><span></span><span></span><span></span><span></span><span></span>
+                </div>
+                <div class="map-pin">
+                  <svg class="icon icon-lg" aria-hidden="true"><use href="#i-pin"/></svg>
+                  <span>Main Boulevard, Gulberg</span>
+                </div>
+              </div>
+              <a class="btn btn-outline" data-directions href="https://www.google.com/maps/search/?api=1&amp;query=123%20Main%20Boulevard%2C%20Gulberg%2C%20Lahore" target="_blank" rel="noopener noreferrer">
+                <svg class="icon icon-md" aria-hidden="true"><use href="#i-directions"/></svg>
+                <span>Get Directions</span>
+              </a>
+            </div>
+          </aside>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- Consistent 4-column footer -->
+  <footer class="site-footer" id="contact-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="#/" aria-label="Aurelia Clinic, home">
+            <span class="brand-mark" aria-hidden="true">A</span>
+            <span class="brand-text">
+              <span class="brand-name" data-clinic-name>Aurelia Clinic</span>
+              <span class="brand-sub">Dental &amp; Skin</span>
+            </span>
+          </a>
+          <p class="footer-note">Experienced specialists, transparent pricing, and direct WhatsApp booking.</p>
+        </div>
+
+        <div class="footer-col">
+          <h2 class="eyebrow">Links</h2>
+          <ul class="footer-links">
+            <li><a href="#/">Home</a></li>
+            <li><a href="#/treatments">Treatments</a></li>
+            <li><a href="#/results">Results</a></li>
+            <li><a href="#/doctors">Doctors</a></li>
+            <li><a href="#/contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h2 class="eyebrow">Address &amp; Hours</h2>
+          <p class="body-md" style="color: var(--text);" data-clinic-address>123 Main Boulevard, Gulberg, Lahore</p>
+          <p class="mono" data-clinic-hours>Mon–Sat, 11:00 AM – 9:00 PM</p>
+          <p class="body-md">Sunday closed</p>
+        </div>
+
+        <div class="footer-col">
+          <h2 class="eyebrow">Phone &amp; Booking</h2>
+          <p class="mono" data-clinic-phone>+92 300 000 0000</p>
+          <a class="btn btn-whatsapp" data-whatsapp="book" href="https://wa.me/923000000000?text=Hello%2C%20I%27d%20like%20to%20book%20an%20appointment." target="_blank" rel="noopener noreferrer">
+            <svg class="icon icon-md" aria-hidden="true"><use href="#i-whatsapp"/></svg>
+            <span>Book on WhatsApp</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© <span id="year">2026</span> <span data-clinic-name>Aurelia Clinic</span>. All rights reserved.</span>
+        <span data-clinic-address>123 Main Boulevard, Gulberg, Lahore</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp button -->
+  <a class="btn btn-whatsapp floating-wa" data-whatsapp="book" href="https://wa.me/923000000000?text=Hello%2C%20I%27d%20like%20to%20book%20an%20appointment." target="_blank" rel="noopener noreferrer" aria-label="Book on WhatsApp">
+    <svg class="icon icon-md" aria-hidden="true"><use href="#i-whatsapp"/></svg>
+    <span>Book on WhatsApp</span>
+  </a>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
